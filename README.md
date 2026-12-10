@@ -17,3 +17,7 @@ Preview images: app/src/main/res/drawable/preview_<templateid>_<style>.png (or p
 
 ## Recover manually
 adb shell settings put secure constant_template_editor_info "<original value>"
+
+## Credits
+
+Original lock-screen tutorial and preview images by [SAMSI](https://vm.tiktok.com/ZS95nQncJtk8e-wUAgw/).
